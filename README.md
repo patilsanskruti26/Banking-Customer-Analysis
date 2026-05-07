@@ -1,15 +1,14 @@
-# Banking-Customer-Analysis
-Data analysis of banking customers using Excel, SQL, Tableau, and Power BI to understand customer behavior, transactions, and financial trends.
-# Bank Loan Analysis
+# Bank Customer Analysis
 
 ## Project Overview
-This project analyzes bank loan data using Excel, Power BI, and Tableau to understand customer behavior, loan distribution, repayment trends, verification status, and financial performance.
+This project analyzes bank loan data using SQL, Excel, Power BI, and Tableau to understand customer behavior, loan distribution, repayment trends, verification status, and financial performance.
 
 The project was created separately in different tools using the same dataset for learning and analysis purposes.
 
 ---
 
 # Tools Used
+- SQL
 - Excel
 - Power BI
 - Tableau
@@ -31,9 +30,21 @@ The dataset contains bank loan-related information such as:
 
 ---
 
-# Key Analysis Performed
+# SQL Analysis
+- Data Cleaning
+- Filtering and Sorting
+- Aggregate Functions
+- GROUP BY Analysis
+- Loan Status Analysis
+- Verification Status Analysis
+- Loan Purpose Analysis
+- Year-wise Loan Analysis
+- State-wise Loan Distribution
+- Customer Segmentation Queries
 
-## Power BI Dashboard Analysis
+---
+
+# Power BI Dashboard Analysis
 - Total Loan Amount Analysis
 - Total Payment Received Analysis
 - Customer Verification Analysis
@@ -47,7 +58,7 @@ The dataset contains bank loan-related information such as:
 
 ---
 
-## Excel Dashboard Analysis
+# Excel Dashboard Analysis
 - Year-wise Loan Trends
 - Loan Amount by Purpose
 - Verification vs Non-Verification Analysis
@@ -59,7 +70,7 @@ The dataset contains bank loan-related information such as:
 
 ---
 
-## Tableau Dashboard Analysis
+# Tableau Dashboard Analysis
 - Grade-wise Revolving Balance Analysis
 - Verification Status Analysis
 - Borrowing Trends by Home Ownership
@@ -84,6 +95,7 @@ The dataset contains bank loan-related information such as:
 
 # Project Files
 - bank_loan_clean_dataset.xlsx
+- Bank Loan SQL Queries.sql
 - Bank Loan Analysis Power BI.pbix
 - Bank Loan Analysis Tableau.twbx
 - Bank Loan Analysis Excel Dashboard.xlsx
@@ -96,4 +108,4 @@ The dataset contains bank loan-related information such as:
 ---
 
 # Conclusion
-This project helps analyze customer loan behavior, financial performance, and loan distribution trends using interactive dashboards and visual analytics tools. It demonstrates practical skills in data cleaning, dashboard creation, KPI analysis, and business reporting using Excel, Power BI, and Tableau.
+This project helps analyze customer loan behavior, financial performance, and loan distribution trends using SQL queries and interactive dashboards created in Excel, Power BI, and Tableau. It demonstrates practical skills in data cleaning, KPI analysis, business reporting, and data visualization.
